@@ -68,7 +68,6 @@ The summary says `Created: 0 Skipped: 4 Failed: 0`. Sixteen rows say "WhatIf: dr
 ### 6. First real run
 I ran the same command without `-WhatIf`. Sixteen new users appeared in the `LabUsers` OU, with department, job title and email filled in. The four rows with bad emails were skipped again. I did not capture a screenshot of the output of this run, so this one shows the result. Later I found that these 16 accounts were created disabled (see step 10).
 
-![Users after the first run](images/09-users-after-first-run.png)
 
 The users show in Active Directory Users and Computers.
 

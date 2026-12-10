@@ -31,7 +31,7 @@ Join a client computer to the domain, apply policies to users, and learn to find
 ## Steps and results
 
 ### 1. Prepare the server
-First I checked the server's clock, then wrote down its IP address and name. I will need the IP to point the client at the domain.
+First I checked the server's clock, IP address and name, then wrote down its IP address and name. I will need the IP to point the client at the domain.
 
 ```powershell
 Get-Date -Format u

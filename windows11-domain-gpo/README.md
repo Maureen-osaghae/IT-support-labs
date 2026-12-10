@@ -4,7 +4,7 @@ A help desk role looks after both users and their computers. In this lab I joine
 
 ## About this lab
 
-This lab builds on the Windows Server 2025 domain controller from my [Hybrid Identity lab](../hybrid-identity-lab/) and the users from my [Bulk Create AD Users lab](../bulk-ad-users-powershell/). All users are made-up test accounts. I designed the procedure with help from an AI assistant (Claude). I then ran every step myself on my own virtual machines and took the screenshots below.
+This lab builds on the Windows Server 2025 domain controller from my [Hybrid Identity lab](../hybrid-identity-lab/) and the users from my [Bulk Create AD Users lab](../bulk-ad-users-powershell/). All users are made-up test accounts. 
 
 ## Goal
 

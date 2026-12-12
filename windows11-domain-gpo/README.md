@@ -51,7 +51,7 @@ I created an OU for computers, so that lab computers do not sit in the default C
 New-ADOrganizationalUnit -Name "LabComputers" -Path "DC=davmauresources,DC=com"
 ```
 
-![LabComputers OU](images/03-labcomputers-ou.png)
+
 
 I created a shared folder with one file in it, for the mapped drive later.
 

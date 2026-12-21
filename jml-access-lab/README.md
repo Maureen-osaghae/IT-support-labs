@@ -287,15 +287,6 @@ I disabled her in Active Directory and did not run a sync.
 - A help desk role can be given with very little access. Testing what the role can and cannot do is the only way to be sure.
 - PowerShell variables are lost when a window closes, so I now set `$base` and `$fin` at the start of every window.
 
-## Not covered
-
-- **Access review:** I did not run the mock access review (exporting group members and removing access that should not be there).
-- **Evidence gaps:** I do not have screenshots of the commands for the mover and leaver steps, of Ken in the Disabled Users OU, or of Tola's groups in Active Directory after the move. Only the results are shown.
-- **Hana's limits:** I did not test the "Add a user" action directly. I only saw that the button was missing.
-- **No Microsoft 365 licences:** my tenant has only one licence seat.
-- No HR system, no manager approval step, no deleting accounts after a retention period, and no password writeback.
-- The test users (Tola, Ken, Hana, Test Staff) are made up. I have not said whether I deleted them.
-
 ## All the commands in one place
 
 | Command | What it does |

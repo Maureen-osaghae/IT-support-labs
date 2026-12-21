@@ -56,7 +56,7 @@ foreach ($d in "Sales administrator","Finance","IT") {
 
 ![Shared folders created](images/03-shared-folders-created.png)
 
-I created Ken Obi, an existing Sales person, put him in the Sales group, and synced to Entra ID.
+I created Ken Obi, an existing Sales person, put him in the Sales Administrator group, and synced to Entra ID.
 
 ```powershell
 New-ADUser -Name "Ken Obi" -GivenName Ken -Surname Obi -SamAccountName kobi -UserPrincipalName kobi@davmauresources.com -Department "Sales administrator" -Path "OU=Sales administrator,$base" -AccountPassword (Read-Host -AsSecureString "Password") -Enabled $true

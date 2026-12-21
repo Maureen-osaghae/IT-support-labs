@@ -43,7 +43,6 @@ foreach ($o in "Sales administrator","IT","Disabled Users") {
 ```
 
 ![New OUs created](images/02-new-ous-created.png)
-![OUs in Active Directory Users and Computers](images/06-ous-in-aduc.png)
 
 Then I created the three shared folders. The share lets everyone in, and the folder permissions (NTFS) decide who can really open each one. Only the matching group, administrators and SYSTEM get access.
 

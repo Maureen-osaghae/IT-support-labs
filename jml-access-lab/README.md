@@ -64,7 +64,6 @@ Add-ADGroupMember -Identity "SG-Sales administrator" -Members kobi
 Start-ADSyncSyncCycle -PolicyType Delta
 ```
 
-![Ken created](images/04-ken-created-in-sales.png)
 ![Ken synced](images/05-ken-synced.png)
 ![Ken in Entra ID](images/07-ken-in-entra.png)
 
